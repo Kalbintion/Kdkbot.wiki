@@ -3,5 +3,7 @@ KDKBot is an IRC bot designed for the Twitch.tv website. Primarily used by strea
 
 # Users
 The current users of this bot in their channel are
+
 Kalbintion: http://twitch.tv/kalbintion
+
 TaitFox: http://twitch.tv/taitfox
