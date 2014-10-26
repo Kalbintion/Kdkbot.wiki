@@ -1,0 +1,27 @@
+# Layout
+The settings.cfg file is setup in a KEY=VALUE pair system, with each key and value pair being on an individual line.
+
+# Settings
+### irc
+This setting is used to determine which irc server to connect to.
+
+### port
+This setting is used to determine which port to connect to.
+
+### channels
+This setting is used to determine which channels to connect to. These channels must be prefixed appropriately and can be separated by commas.
+
+### oauth
+This setting is used for the password for the Twitch.tv servers
+
+### nick
+This setting is used for the nickname to be used by the bot when loggingi n.
+
+### verbose
+This determines if the bot should write contents to the console window
+
+### logChat
+This determines if the bot should write contents to the log files. Each log file is named by date.
+
+### logIgnores
+This determines which lines to ignore completely, using a REGEX.
