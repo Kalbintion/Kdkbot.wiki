@@ -11,9 +11,10 @@ Since the above can be a bit annoying to decipher, the syntax for each sub-comma
 ## New
 _commands new_ is a way to add additional commands to a particular channel. This command expects a trigger word, a rank, and the message. A _trigger_ word is the command text that will cause the message to show, assuming a user is of at least the provided _rank_.
 
-The _message_ can consist of various percent-args that will expand into variable amounts of content. See [Percent-Args](#Percent-Args) for more details.
+The _message_ can consist of various percent-args that will expand into variable amounts of content. See [Percent-Args](#percent-args) for more details.
 
 ## Edit
+**This portion is not yet fully implemented**
 _commands edit_ is a way to edit existing commands for a particular channel.
 
 ## List
