@@ -15,6 +15,8 @@ Since the above can be a bit annoying to decipher, the syntax for each sub-comma
 * counter mult &lt;name> &lt;value>
 * counter / &lt;name> &lt;value>
 * counter divide &lt;name> &lt;value>
+* counter = &lt;name>
+* counter get &lt;name>
 
 ## New
 _counter new_ will add a new counter to keep track of. It expects a _name_ of the counter and will start at 0 if no _value_ is provided.
@@ -33,3 +35,6 @@ _counter *_ and _counter mult_ will multiply a given counter by _name_ by _value
 
 ## Divide (/)
 _counter /_ and _counter divide_ will divide a given counter by _name_ by _value_.
+
+## Get (=)
+_counter =_ and _counter get_ will respond with the value from the counter by _name_
