@@ -6,21 +6,21 @@ from channel to channel.
 There are presently no default commands at this level.
 
 ## Rank 1
-* [AMA](/AMA) <get <index> | add <question> | remove <index> | save | next | index | repeat>
+* [AMA](/AMA) &gtr;get &gtr;index> | add &gtr;question> | remove &gtr;index> | save | next | index | repeat>
 * commands list [rank]
-* quote <get <index> | add <quote> | remove <index> | save>
+* quote &gtr;get &gtr;index> | add &gtr;quote> | remove &gtr;index> | save>
 * 8ball [question]
 * conch [question]
 * coin
 
 ## Rank 2
-* multi <user1 [user2 [userN ...]]>
+* multi &gtr;user1 [user2 [userN ...]]>
 
 ## Rank 3
-* commands new <trigger> <level> <message>
-* commands edit <trigger> <level> <message>
-* perm <set <user> <rank> | get <user>>
-* raid <user>
+* commands new &gtr;trigger> &gtr;level> &gtr;message>
+* commands edit &gtr;trigger> &gtr;level> &gtr;message>
+* perm &gtr;set &gtr;user> &gtr;rank> | get &gtr;user>>
+* raid &gtr;user>
 
 ## Rank 4
 There are presently no default commands at this level.
