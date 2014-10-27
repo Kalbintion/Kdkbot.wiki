@@ -14,13 +14,13 @@ There are presently no default commands at this level.
 * [coin](/Kalbintion/Kdkbot/wiki/Coin)
 
 ## Rank 2
-* multi &lt;user1 [user2 [userN ...]]>
+* [multi](/Kalbintion/Kdkbot/wiki/Multi) &lt;user1 [user2 [userN ...]]>
 
 ## Rank 3
-* commands new &lt;trigger> &lt;level> &lt;message>
-* commands edit &lt;trigger> &lt;level> &lt;message>
-* perm &lt;set &lt;user> &lt;rank> | get &lt;user>>
-* raid &lt;user>
+* [commands new](/Kalbintion/Kdkbot/wiki/Commands) &lt;trigger> &lt;level> &lt;message>
+* [commands edit](/Kalbintion/Kdkbot/wiki/Commands) &lt;trigger> &lt;level> &lt;message>
+* [perm](/Kalbintion/Kdkbot/wiki/Perm) &lt;set &lt;user> &lt;rank> | get &lt;user>>
+* [raid](/Kalbintion/Kdkbot/wiki/Raid) &lt;user>
 
 ## Rank 4
 There are presently no default commands at this level.
