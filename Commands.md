@@ -1,4 +1,3 @@
-<div>
 **Commands** can change from channel to channel due to the usage of additional
 custom string based commands. However, there are standard commands that persist
 from channel to channel.
@@ -7,11 +6,11 @@ from channel to channel.
 There are presently no default commands at this level.
 
 ## Rank 1
+```
 ama <get <index> | add <question> | remove <index> | save | next | index | repeat>
-
 commands list [rank]
-
 quote <get <index> | add <quote> | remove <index> | save>
+```
 
 ## Rank 2
 multi <user1 [user2 [userN ...]]>
@@ -30,4 +29,3 @@ There are presently no default commands at this level.
 
 ## Rank 5
 There are presently no default commands at this level.
-</div>
