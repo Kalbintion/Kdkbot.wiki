@@ -7,11 +7,12 @@ There are presently no default commands at this level.
 
 ## Rank 1
 ```
-ama <get <index> | add <question> | remove <index> | save | next | index | repeat>
+[AMA](/AMA) <get <index> | add <question> | remove <index> | save | next | index | repeat>
 commands list [rank]
 quote <get <index> | add <quote> | remove <index> | save>
 8ball [question]
 conch [question]
+coin
 ```
 
 ## Rank 2
