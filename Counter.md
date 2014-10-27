@@ -22,14 +22,14 @@ _counter new_ will add a new counter to keep track of. It expects a _name_ of th
 ## Delete & Remove
 _counter delete_ and _counter remove_ will remove a given counter by _name_
 
-## + &#8212;  Add
+## Add (+)
 _counter +_ and _counter add_ will increment a given _name_d counter by 1 unless a _value_ is provided.
 
-## - &#8212;  Sub
+## Sub (-)
 _counter -_ and _counter sub_ will decrement a given _name_d counter by 1 unless a _value_ is provided.
 
-## * &#8212;  Mult
+## Mult (*)
 _counter *_ and _counter mult_ will multiply a given _name_d counter by _value_.
 
-## / &#8212; Divide
+## Divide (/)
 _counter /_ and _counter divide_ will divide a given _name_d counter by _value_.
