@@ -1,3 +1,4 @@
+<div>
 **Commands** can change from channel to channel due to the usage of additional
 custom string based commands. However, there are standard commands that persist
 from channel to channel.
@@ -29,3 +30,4 @@ There are presently no default commands at this level.
 
 ## Rank 5
 There are presently no default commands at this level.
+</div>
