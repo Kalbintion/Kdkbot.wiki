@@ -1,0 +1,34 @@
+**commands** is a core command found with Kdkbot. This command is the basis for adding additional custom string commands from channel to channel.
+
+## Syntax
+commands &lt;new &lt;trigger> &lt;rank> &lt;message> | edit &lt;trigger> &lt;rank &lt;new_rank> | message &lt;new_message>> | list [rank] >
+
+Since the above can be a bit annoying to decipher, the syntax for each sub-command is as follows:
+* commands new &lt;trigger> &lt;rank> &lt;message>
+* commands edit &lt;trigger> &lt;rank &lt;new_rank> | message &lt;new_message>>
+* commands list [rank]
+
+## New
+_commands new_ is a way to add additional commands to a particular channel. This command expects a trigger word, a rank, and the message. A _trigger_ word is the command text that will cause the message to show, assuming a user is of at least the provided _rank_.
+
+The _message_ can consist of various percent-args that will expand into variable amounts of content. See [Percent-Args](#Percent-Args) for more details.
+
+## Edit
+_commands edit_ is a way to edit existing commands for a particular channel.
+
+## List
+_commands list_ is a way to display available commands for a particular channel. This list is valid **only** for the person who used the command unless a rank is provided to list the available commands for.
+
+## Percent-Args
+This is a list of the percentage arguments that can be used in the _message_ portion for a custom command.
+
+* %USER% &#8212; Replaces this with the user name of the person who used command
+* %CHAN% &#8212; Replaces this with the current channel name this command is used in
+* %LOGIN% &#8212; Replaces this with the login name of the person who used command. Often will produce identical results to %USER%
+* %HOSTNAME% &#8212; Replaces this with the hostname of the person who used command. Often will be the text _%USER%.tmi.twitch.tv_.
+* %ARGS% &#8212; Replaces this with the text after the command
+* %ARGS:_index_% &#8212; Replaces this with the argument matching _index_. Commands are split into separated arguments by spaces. i.e: "examplecommand this is a set of arguments" gives %ARGS:1% the word "this" and %ARGS:6% the word "arguments"
+* %CNTR:_name_% &#8212; Replaces this with a counters value given by _name_. See [Counters](/Kalbintion/Kdkbot/wiki/Counters) for more information
+* %RND% &#8212; Replaces this with a random number from -2 billion to 2 billion.
+* %RND:_max_% &#8212; Replaces this with a random number from 0 to _max_.
+* %RND:_min_,_max_% &#8212; Replaces this with a random number from _min_ to _max_.
