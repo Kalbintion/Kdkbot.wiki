@@ -2,6 +2,9 @@
 custom string based commands. However, there are standard commands that persist
 from channel to channel.
 
+## Format
+Commands presented on this page have a particular formatting. Anything enclosed within &gt; and &lt;'s are required material. Those enclosed in [ and ]'s are optional parameters. Settings split between each other by a | (pipe) character indicates an OR, meaning it is one side or the other, but not both. Additional information on the command, what the purpose is, and what expected values may be are indicated on the respective command page that is available to be linked to directly by clicking on the command name itself.
+
 ## Rank 0
 There are presently no default commands at this level.
 
