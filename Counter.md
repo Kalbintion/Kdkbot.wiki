@@ -38,3 +38,6 @@ _counter /_ and _counter divide_ will divide a given counter by _name_ by _value
 
 ## Get (=)
 _counter =_ and _counter get_ will respond with the value from the counter by _name_
+
+## Custom Command Usage
+Counters can be used within custom [Commands](/Kalbintion/Kdkbot/wiki/Commands) by providing a percent-arg with the correct counter name. For example, a counter with name _countex_ would be inserted in a custom commands message by using %CNTR:countex%
