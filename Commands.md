@@ -7,7 +7,7 @@ There are presently no default commands at this level.
 
 ## Rank 1
 * [ama](/Kalbintion/Kdkbot/wiki/AMA) &lt;get &lt;index> | add &lt;question> | remove &lt;index> | save | next | index | repeat>
-* [commands](/Kalbintion/Kdkbot/wiki/Commands] list [rank]
+* [commands](/Kalbintion/Kdkbot/wiki/Commands) list [rank]
 * [quote](/Kalbintion/Kdkbot/wiki/Quote) &lt;get &lt;index> | add &lt;quote> | remove &lt;index> | save>
 * [8ball](/Kalbintion/Kdkbot/wiki/Conch) [question]
 * [conch](/Kalbintion/Kdkbot/wiki/Conch) [question]
