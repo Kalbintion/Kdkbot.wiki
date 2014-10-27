@@ -14,7 +14,7 @@ _commands new_ is a way to add additional commands to a particular channel. This
 The _message_ can consist of various percent-args that will expand into variable amounts of content. See [Percent-Args](#percent-args) for more details.
 
 ## Edit
-**This portion is not yet fully implemented**
+**This portion is not yet fully implemented**<br />
 _commands edit_ is a way to edit existing commands for a particular channel.
 
 ## List
