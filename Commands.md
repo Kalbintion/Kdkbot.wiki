@@ -32,6 +32,8 @@ _commands remove_ is a way to remove custom commands from a particular channel. 
 _commands list_ is a way to display available commands for a particular channel. This list is valid **only** for the person who used the command unless a rank is provided to list the available commands for.
 
 ## Percent-Args
+Percent-Args is a method in which to include non-static information within custom commands. Their syntax is styled around the Windows Batch Variable system and those familiar with that system should feel at home with these.
+
 This is a list of the percentage arguments that can be used in the _message_ portion for a custom command.
 
 * %USER% &#8212; Replaces this with the user name of the person who used command
