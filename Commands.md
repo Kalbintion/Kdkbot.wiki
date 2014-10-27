@@ -10,6 +10,8 @@ There are presently no default commands at this level.
 ama <get <index> | add <question> | remove <index> | save | next | index | repeat>
 commands list [rank]
 quote <get <index> | add <quote> | remove <index> | save>
+8ball [question]
+conch [question]
 ```
 
 ## Rank 2
