@@ -1,6 +1,6 @@
 **Commands** can change from channel to channel due to the usage of additional
 custom string based commands. However, there are standard commands that persist
-from channel to channel.
+from channel to channel. Please be aware that this wiki is not here to document channel dependent commands and instead usage of the _help <command>_ syntax should be used instead.
 
 ## Format
 Commands presented on this page have a particular formatting. Anything enclosed within &lt; and &gt;'s are required material. Those enclosed in [ and ]'s are optional parameters. Settings split between each other by a | (pipe) character indicates an OR, meaning it is one side or the other, but not both. Additional information on the command, what the purpose is, and what expected values may be are indicated on the respective command page that is available to be linked to directly by clicking on the command name itself.
