@@ -6,7 +6,7 @@ from channel to channel.
 There are presently no default commands at this level.
 
 ## Rank 1
-* [AMA](/AMA) &lt;get &lt;index> | add &lt;question> | remove &lt;index> | save | next | index | repeat>
+* [AMA](/Kalbintion/Kdkbot/wiki/AMA) &lt;get &lt;index> | add &lt;question> | remove &lt;index> | save | next | index | repeat>
 * commands list [rank]
 * quote &lt;get &lt;index> | add &lt;quote> | remove &lt;index> | save>
 * 8ball [question]
