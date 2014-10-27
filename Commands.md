@@ -17,9 +17,9 @@ The _message_ can consist of various percent-args that will expand into variable
 **This portion is not yet fully implemented**<br />
 _commands edit_ is a way to edit existing commands for a particular channel. It expects the commands _trigger_ word to know which command to edit. From there, it expects one of the keywords: _rank_, _message_, _available_ to indicate which option to change and an appropriate value after it.
 
-*_rank_ expects a numerical value, that can be anywhere from -2 billion to 2 billion.
-*_message_ expects a string associated with it. See the [new](#new) section for more information.
-*_available_ expects a boolean value that indicates whether this command is available (_true_) or not available (_false_)
+* _rank_ expects a numerical value, that can be anywhere from -2 billion to 2 billion.
+* _message_ expects a string associated with it. See the [new](#new) section for more information.
+* _available_ expects a boolean value that indicates whether this command is available (_true_) or not available (_false_)
 
 ## List
 _commands list_ is a way to display available commands for a particular channel. This list is valid **only** for the person who used the command unless a rank is provided to list the available commands for.
