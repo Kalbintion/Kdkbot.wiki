@@ -1,11 +1,11 @@
 **commands** is a core command found with Kdkbot. This command is the basis for adding additional custom string commands from channel to channel.
 
 ## Syntax
-commands &lt;new &lt;trigger> &lt;rank> &lt;message> | edit &lt;trigger> &lt;rank &lt;new_rank> | remove &lt;trigger> | message &lt;new_message>> | list [rank] >
+commands &lt;new &lt;trigger> &lt;rank> &lt;message> | edit &lt;trigger> &lt;method &lt;new value>> | remove &lt;trigger> | list [rank] >
 
 Since the above can be a bit annoying to decipher, the syntax for each sub-command is as follows:
 * commands new &lt;trigger> &lt;rank> &lt;message>
-* commands edit &lt;trigger> &lt;rank &lt;new_rank> | message &lt;new_message>>
+* commands edit &lt;trigger> &lt;method> &lt;new value>
 * commands remove &lt;trigger>
 * commands list [rank]
 
@@ -15,12 +15,12 @@ _commands new_ is a way to add additional commands to a particular channel. This
 The _message_ can consist of various percent-args that will expand into variable amounts of content. See [Percent-Args](#percent-args) for more details.
 
 ## Edit
-**This sub-command is not yet fully implemented**<br />
-_commands edit_ is a way to edit existing commands for a particular channel. It expects the commands _trigger_ word to know which command to edit. From there, it expects one of the keywords: _rank_, _message_, _available_ to indicate which option to change and an appropriate value after it.
+_commands edit_ is a way to edit existing commands for a particular channel. It expects the commands _trigger_ word to know which command to edit. From there, it expects one of the keywords: _level_, _message_, _available_, or _trigger_ to indicate which option to change and an appropriate value after it.
 
-* _rank_ expects a numerical value, that can be anywhere from -2 billion to 2 billion.
+* _level_ expects a numerical value, that can be anywhere from -2 billion to 2 billion.
 * _message_ expects a string associated with it. See the [new](#new) section for more information.
 * _available_ expects a boolean value that indicates whether this command is available (_true_) or not available (_false_)
+* _trigger_ expects a new command trigger word
 
 ## Remove
 **This sub-command is not yet fully implemented**<br />
