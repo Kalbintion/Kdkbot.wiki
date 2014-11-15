@@ -1,11 +1,12 @@
 **commands** is a core command found with Kdkbot. This command is the basis for adding additional custom string commands from channel to channel.
 
 ## Syntax
-commands &lt;new &lt;trigger> &lt;rank> &lt;message> | edit &lt;trigger> &lt;method &lt;new value>> | remove &lt;trigger> | list [rank] >
+commands &lt;new &lt;trigger> &lt;rank> &lt;message> | edit &lt;trigger> &lt;method &lt;new value>> | remove &lt;trigger> | list [rank] | view &lt;trigger> &lt;method>>
 
 Since the above can be a bit annoying to decipher, the syntax for each sub-command is as follows:
 * commands new &lt;trigger> &lt;rank> &lt;message>
 * commands edit &lt;trigger> &lt;method> &lt;new value>
+* commands view &lt;trigger> &lt;method>
 * commands remove &lt;trigger>
 * commands list [rank]
 
@@ -13,6 +14,9 @@ Since the above can be a bit annoying to decipher, the syntax for each sub-comma
 _commands new_ is a way to add additional commands to a particular channel. This command expects a trigger word, a rank, and the message. A _trigger_ word is the command text that will cause the message to show, assuming a user is of at least the provided _rank_.
 
 The _message_ can consist of various percent-args that will expand into variable amounts of content. See [Percent-Args](#percent-args) for more details.
+
+## View
+_commands view_ is a way to see a commands values without having to have the preknowledge of what they are. It expects the commands _trigger_ word to know which command to look at. From there, it expects one of the keywords: _level_, _message_, or _available_ to indication which option to send information for.
 
 ## Edit
 _commands edit_ is a way to edit existing commands for a particular channel. It expects the commands _trigger_ word to know which command to edit. From there, it expects one of the keywords: _level_, _message_, _available_, or _trigger_ to indicate which option to change and an appropriate value after it.
