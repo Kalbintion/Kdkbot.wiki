@@ -23,7 +23,6 @@ _commands edit_ is a way to edit existing commands for a particular channel. It 
 * _trigger_ expects a new command trigger word
 
 ## Remove
-**This sub-command is not yet fully implemented**<br />
 _commands remove_ is a way to remove custom commands from a particular channel. It expects the commands _trigger_ word to know which command to remove. Please note that this command will not work on removing core commands, or commands you do not have the rank to remove.'
 
 **Warning**: While the user may not have permission to remove a command, they may edit the command to reduce the required rank to something that then permits them to remove the command. This is intended behavior and will not be modified. Be wary of what information is presented in higher-ranked commands and what their actions may hold for users who exploit this mechanic
