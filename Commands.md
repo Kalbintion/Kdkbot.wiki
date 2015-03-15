@@ -49,3 +49,32 @@ This is a list of the percentage arguments that can be used in the _message_ por
 * %RND% &#8212; Replaces this with a random number from -2 billion to 2 billion.
 * %RND:_max_% &#8212; Replaces this with a random number from 0 to _max_.
 * %RND:_min_,_max_% &#8212; Replaces this with a random number from _min_ to _max_.
+* %LEET:_text_% &#8212; Replaces the supplied text with its leet equiavelents.
+* %UPPER:_text_% &#8212; replaces the supplied _text_ in its all uppercase form.
+* %LOWER:_text_% &#8212; Replaces the supplied _text_ in its all lowercase form.
+
+### Percent-Args Nesting
+Nesting of Percent-Args is possible, however there is a specific order in which these are processed and can severely impact the outcome of the message. Some care has been taken into consideration of which would be best and when to process, but not all instances are available. The order in which the percent-args are processed are:
+* %USER%
+* %CHAN%
+* %LOGIN%
+* %HOSTNAME%
+* %ARGS%
+* %ARGS:_index_%
+* %CNTR:_name_%
+* %RND%
+* %RND:_max_%
+* %RND:_min_,_max_%
+* %UPPER:_text_%
+* %LOWER:_text_%
+* %LEET:_text_%
+
+If nesting them are desired, please keep in mind that whatever the output may be from the previous operation is what will be sent to the next operation. Some operations cannot be nested properly due to the fact that they require additional information and will instantly assume the % following a : is the end of the percent-arg. See examples below for some ideas.
+
+Examples:
+* %UPPER:%LOWER:_some text here_%% will result in a message saying "LOWER:_some text here_%%"
+** This issue is due to a parsing related problem which stems from a procedural parsing system
+* %LOWER:%UPPER:_some text here_%% will result in a message saying "_some text here_"
+* %UPPER:%ARGS%% will result in a message saying "%ARGS%" (%ARGS% is what is supplied by a user)
+* %ARGS:%ARGS%% will result in the same message being repeated _if and only if_ the message is "1" - fails to show anything in any other case
+* %CNTR:%ARGS%% will return a counter value for the given message. Will not show anything if the supplied counter doesnt exist.
