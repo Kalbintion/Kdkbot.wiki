@@ -30,3 +30,22 @@ There are presently no default commands at this level.
 
 ## Rank 5
 There are presently no default commands at this level.
+
+## Default Custom Commands
+You may have noticed a lack of ban commands and etc in the above lists, this is because these commands are not considered core commands, they are custom commands that are created upon a channel initialization.
+
+### Rank 3
+* b &lt;user> OR ban &lt;user> - This will ban the provided user
+* t &lt;user> OR timeout &lt;user> - This will timeout the provided user for 10 minutes
+* t &lt;user>  &lt;time> OR timeout &lt;user>  &lt;time> - This will timeotu the provided user for a specified amount of time.
+* ut &lt;user> - This will pardon a user from the channel (untime them out)
+* clear - This will clear the chat
+* ub &lt;user> OR unban &lt;user> - This will unban a user from the channel
+* p &lt;user> OR purge &lt;user> - This will purge the chat for a particular user.
+* slow &lt;time> - This will cause the chat delay in the channel for the specified time.
+* slowoff - Turns off slow-mode
+* subsonly - Turns on only subscriber only mode for a channel
+* subsoff - Turns off subscriber only
+* r9kbeta - Enables r9kbeta, see r9kbetainfo for more information
+* r9kbetaoff - Disales r9kbeta, see r9kbetainfo for more information
+* r9kbetainfo - This will not allow users to post non-unique messages to the channel. It will check for a minimum of 9 characters that are not symbol unicode characters.
