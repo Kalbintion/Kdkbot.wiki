@@ -7,3 +7,5 @@ The current users of this bot in their channel are:
 Kalbintion: http://twitch.tv/kalbintion
 
 TaitFox: http://twitch.tv/taitfox
+
+Mythicalsnugglebug: http://twitch.tv/mythicalsnugglebug
