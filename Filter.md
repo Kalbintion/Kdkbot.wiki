@@ -32,3 +32,17 @@ _filter reload_ has not yet been implemented but will manually reload the filter
 
 # Size
 _filter size_ will return the total number of filters for the channel.
+
+# Type
+There are certain _type_s of filters. These types are specified by using a number or a word.
+* 0 _OR_ none - Will do nothing if the filter is hit. This is useful for storing an inactive filter if its needed later on.
+* 1 _OR_ purge - Will purge a users chat from the channel. Note: This requires the bot to have chat moderator
+* 2 _OR_ timeout - Will timeout a user from the channel for the default 10 minutes. Note: This requires the bot to have chat moderator.
+* 3 _OR_ ban - Will ban user from the channel. Note: This requires the bot to have chat moderator.
+* 4 _OR_ message - Similar to _none_, but will send a message to the channel if this filter type is triggered.
+
+# Value
+The _value_ for filters are as follows:
+* type - Shows the type (See above section)
+* regex - Shows the regular expression
+* info - Shows the message associated with a filter. All filters can have a message associated with it, however it will not send one without being of _Type message_
