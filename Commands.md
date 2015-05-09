@@ -39,6 +39,7 @@ Percent-Args is a method in which to include non-static information within custo
 
 This is a list of the percentage arguments that can be used in the _message_ portion for a custom command.
 
+* %CMD:_cmd_% &#8212; Replaces this with the custom _cmd_ text.
 * %USER% &#8212; Replaces this with the user name of the person who used command
 * %CHAN% &#8212; Replaces this with the current channel name this command is used in
 * %LOGIN% &#8212; Replaces this with the login name of the person who used command. Often will produce identical results to %USER%
@@ -57,6 +58,7 @@ This is a list of the percentage arguments that can be used in the _message_ por
 
 ### Percent-Args Nesting
 Nesting of Percent-Args is possible, however there is a specific order in which these are processed and can severely impact the outcome of the message. Some care has been taken into consideration of which would be best and when to process, but not all instances are available. The order in which the percent-args are processed are:
+* %CMD:_cmd_%
 * %USER%
 * %CHAN%
 * %LOGIN%
