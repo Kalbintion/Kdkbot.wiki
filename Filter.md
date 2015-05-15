@@ -4,7 +4,7 @@
 filter &lt;&lt;new> &lt;type> &lt;regex> | &lt;remove> &lt;index> | &lt;view> &lt;index> &lt;value> | &lt;edit> &lt;index> &lt;value> &lt;new_value> | &lt;save> | &lt;reload> | &lt;size>
 
 Since the above can be a bit annoying to decipher, the syntax for each sub-command is as follows:
-* filter &lt;&lt;new> &lt;type> &lt;regex>
+* filter &lt;new> &lt;type> &lt;regex>
 * filter &lt;remove> &lt;index>
 * filter &lt;view> &lt;index> &lt;value>
 * filter &lt;edit> &lt;index> &lt;value> &lt;new value>
