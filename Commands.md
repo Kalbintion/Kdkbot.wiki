@@ -21,7 +21,7 @@ _commands view_ is a way to see a commands values without having to have the pre
 ## Edit
 _commands edit_ is a way to edit existing commands for a particular channel. It expects the commands _trigger_ word to know which command to edit. From there, it expects one of the keywords: _level_, _message_, _available_, or _trigger_ to indicate which option to change and an appropriate value after it.
 
-* _level_ expects a numerical value, that can be anywhere from -2 billion to 2 billion.
+* _rank_ expects a numerical value, that can be anywhere from -2 billion to 2 billion.
 * _message_ expects a string associated with it. See the [new](#new) section for more information.
 * _available_ expects a boolean value that indicates whether this command is available (_true_) or not available (_false_)
 * _trigger_ expects a new command trigger word
