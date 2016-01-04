@@ -34,7 +34,7 @@ _commands remove_ is a way to remove custom commands from a particular channel. 
 ## List
 _commands list_ is a way to display available commands for a particular channel. This list is valid **only** for the person who used the command unless a rank is provided to list the available commands for. To specify only custom commands to be shown, which removes the **core** and **default** commands from the list, use _commands list custom_ or _commands list c_. 
 
-A rank may be specified afterwards to only show commands at a particular rank. (ie: _commands list 3_ or _commands list c 3_)
+A rank may be specified afterwards to only show commands at a particular rank. (ie: _commands list 3_ or _commands list c 3_) A rank of "*" can be supplied to show all commands in a particular channel. Be aware that this can cause a massive amount of chat spam depending on the number of commands!
 
 ## Percent-Args
 Percent-Args is a method in which to include non-static information within custom commands. Their syntax is styled around the Windows Batch Variable system and those familiar with that system should feel at home with these.
