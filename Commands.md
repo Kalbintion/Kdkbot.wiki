@@ -8,7 +8,7 @@ Since the above can be a bit annoying to decipher, the syntax for each sub-comma
 * commands edit &lt;trigger> &lt;method> &lt;new value>
 * commands view &lt;trigger> &lt;method>
 * commands remove &lt;trigger>
-* commands list [rank]
+* commands list [c | custom] [rank]
 
 ## New
 _commands new_ is a way to add additional commands to a particular channel. This command expects a trigger word, a rank, and the message. A _trigger_ word is the command text that will cause the message to show, assuming a user is of at least the provided _rank_.
@@ -32,7 +32,9 @@ _commands remove_ is a way to remove custom commands from a particular channel. 
 **Warning**: While the user may not have permission to remove a command, they may edit the command to reduce the required rank to something that then permits them to remove the command. This is intended behavior and will not be modified. Be wary of what information is presented in higher-ranked commands and what their actions may hold for users who exploit this mechanic
 
 ## List
-_commands list_ is a way to display available commands for a particular channel. This list is valid **only** for the person who used the command unless a rank is provided to list the available commands for.
+_commands list_ is a way to display available commands for a particular channel. This list is valid **only** for the person who used the command unless a rank is provided to list the available commands for. To specify only custom commands to be shown, which removes the **core** and **default** commands from the list, use _commands list custom_ or _commands list c_. 
+
+A rank may be specified afterwards to only show commands at a particular rank. (ie: _commands list 3_ or _commands list c 3_)
 
 ## Percent-Args
 Percent-Args is a method in which to include non-static information within custom commands. Their syntax is styled around the Windows Batch Variable system and those familiar with that system should feel at home with these.
