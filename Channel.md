@@ -7,3 +7,15 @@ The commandPrefix gives you the ability to change a channels command prefix, thi
 
 ## commandProcessing
 The commandProcessing option gives you the ability to entirely turn off the bots processing of messages for commands.
+
+## logChat
+** NOT IMPLEMENTED ** This setting accepts a true or false value and determines if messages from this chat will be logged.
+
+## rankQuotes
+This is the same as a permission rank level for the quotes command. Accepts numbers only at this time.
+
+## rankAMA
+This is the same as a permission rank level for the ama command. Accepts numbers only at this time.
+
+## rankCounters
+This is the same as a permission rank level for the counter command. Accepts numbers only at this time.
