@@ -19,3 +19,15 @@ This is the same as a permission rank level for the ama command. Accepts numbers
 
 ## rankCounters
 This is the same as a permission rank level for the counter command. Accepts numbers only at this time.
+
+## rankChannel
+This is the same as a permission rank level for the channel command. Accepts numbers only at this time.
+
+## rankPermit
+This is the same as a permission rank level for the permit command. Accepts numbers only at this time.
+
+## rankPerm
+This is the same as a permission rank level for the perm command. Accepts only numbers at this time.
+
+## rankForward
+This is the same as a permission rank level for the forward command. Accepts only numbers at this time.
