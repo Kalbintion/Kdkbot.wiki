@@ -4,25 +4,25 @@
 filter &lt;&lt;new> &lt;type> &lt;regex> | &lt;remove> &lt;index> | &lt;view> &lt;index> &lt;value> | &lt;edit> &lt;index> &lt;value> &lt;new_value> | &lt;save> | &lt;reload> | &lt;size>
 
 Since the above can be a bit annoying to decipher, the syntax for each sub-command is as follows:
-* filter &lt;new> &lt;type> &lt;regex>
-* filter &lt;remove> &lt;index>
-* filter &lt;view> &lt;index> &lt;value>
-* filter &lt;edit> &lt;index> &lt;value> &lt;new value>
+* filter &lt;new> &lt;type> &lt;name> &lt;regex>
+* filter &lt;remove> (&lt;index> | &lt;name>)
+* filter &lt;view> (&lt;index> | &lt;name>) &lt;value>
+* filter &lt;edit> (&lt;index> | &lt;name>) &lt;value> &lt;new value>
 * filter &lt;save>
 * filter &lt;reload>
 * filter &lt;size>
 
 # New
-_filter new_ will create a new filter with a given _type_ (See Type for more information) and regular expression (_regex_).
+_filter new_ will create a new filter with a given human readable _name_ with type _type_ (See Type for more information) and regular expression (_regex_).
 
 # Remove
-_filter remove_ will remove an already created filter with a given _index_.
+_filter remove_ will remove an already created filter with a given _name_ or _index_.
 
 # View
-_filter view_ will show the information of a filter with the given _index_ for the given _value_ (See Value for more information)
+_filter view_ will show the information of a filter with the given _name_ or _index_ for the given _value_ (See Value for more information)
 
 # Edit
-_filter edit_ will edit the information of a filter with the given _index_ for the given _value_ with the _new value_
+_filter edit_ will edit the information of a filter with the given _name_ or _index_ for the given _value_ with the _new value_
 
 # Save
 _filter save_ has not yet been implemented but will manually save the filter list. This is done automatically and should not be needed.
