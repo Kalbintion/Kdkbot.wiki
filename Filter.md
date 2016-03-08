@@ -1,7 +1,7 @@
 **filters** is a core command found within Kdkbot. Filters are ways to handle chat messages automatically that may not be command based. This is useful for automatically purging people under the age of 18, banning sensitive words, warning, etc.
 
 ## Syntax
-filter &lt;&lt;new> &lt;type> &lt;regex> | &lt;remove> &lt;index> | &lt;view> &lt;index> &lt;value> | &lt;edit> &lt;index> &lt;value> &lt;new_value> | &lt;save> | &lt;reload> | &lt;size>
+filter &lt;&lt;new> &lt;type> &lt;name> &lt;regex> | &lt;remove> (&lt;index> | &lt;name>) | &lt;view> (&lt;index> | &lt;name>) &lt;value> | &lt;edit> (&lt;index> | &lt;name>) &lt;value> &lt;new_value> | &lt;save> | &lt;reload> | &lt;size>
 
 Since the above can be a bit annoying to decipher, the syntax for each sub-command is as follows:
 * filter &lt;new> &lt;type> &lt;name> &lt;regex>
