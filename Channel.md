@@ -1,6 +1,6 @@
 ***CHANNEL*** is a basic channel operator command found in any channel Kdkbot is a part of. 
 ## Syntax
-* channel &lt;commandPrefix &lt;new prefix> | &lt;commandProcessing> &lt;true | false>
+* channel (&lt;commandPrefix &lt;new prefix> | [&lt;commandProcessing> | &lt;logChat>] &lt;true | false> | [&lt;rankQuotes | rankAMA | rankCounters | rankChannel | rankPermit | rankPerm | rankForward> &lt;integer>)
 
 ## commandPrefix
 The commandPrefix gives you the ability to change a channels command prefix, this is defaulted to the pipe (|) character.
