@@ -1,6 +1,6 @@
 Kdkbot can be requested either through the [Issues](https://github.com/Kalbintion/Kdkbot/issues) page or by leaving [Kalbintion](http://www.twitch.tv/kalbintion/profile) a message on twitch.tv
 
-It can take up to 48 hours for your message to be seen and responded to, so please be aware of this. After your message has been received you will receive a response indicating the bot has either joined or has yet to join your channel and initialized. Once the bot has been initialized, see [[After Initialization]].
+It can take up to 48 hours for your message to be seen and responded to, so please be aware of this. After your message has been received you will receive a response indicating the bot has either joined or has yet to join your channel and initialized. Once the bot has been initialized, see After Initialization.
 
 # After Initialization
 Once the bot has been initialized in the channel it will be residing in, it will have given permission to the _channel owner_ and to _Kalbintion_. The channel owner is then free to use commands to give others permission to the bot, add new commands, etc as described on [[Command Reference]].
