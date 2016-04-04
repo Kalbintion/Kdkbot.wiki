@@ -6,6 +6,7 @@ _Kdkbot_ by default uses the pipe character (|) typically located above the ente
 ###### Changing command prefix
 * **channel commandPrefix something** will change the command prefix (default |) to _something_.
 
+###### Enable/Disable the bot
 * **channel commandProcessing true/false** will enable (_true_) or disable (_false_) the bot in the channel, the channel commands will still work.
 
 # Giving Users Permission
