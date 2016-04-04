@@ -18,3 +18,7 @@ There is a lot of information for custom commands on the [[Commands]] page, and 
 
 ###### Removing a command:
 * **commands remove something** will remove the command that is triggered by _something_.
+
+# Channel Settings
+###### Changing command prefix
+* **channel commandPrefix something** will change the command prefix (default |) to _something_.
