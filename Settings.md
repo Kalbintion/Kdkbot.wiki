@@ -1,3 +1,5 @@
+### **Note: This page is about an internal file that is not normally seen by end-users. See [[Channel]] for channel settings.**
+
 # Layout
 The settings.cfg file is setup in a KEY=VALUE pair system, with each key and value pair being on an individual line.
 
@@ -25,3 +27,12 @@ This determines if the bot should write contents to the log files. Each log file
 
 ### logIgnores
 This determines which lines to ignore completely, using a REGEX.
+
+### logChatLocation
+Where to store the chat log files. Note that this location will have additional folders and files created on a per-channel basis the bot is in.
+
+### clientId
+Currently unused.
+
+### masterCommands
+The username the bot should refer to for all [[Master Commands]] to make sure they are able to be used. These commands are always prefixed with a double pipe (||). _This setting is temporary until a web-end can be developed._
