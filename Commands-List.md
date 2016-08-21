@@ -39,7 +39,7 @@ You may have noticed a lack of ban commands and etc in the above lists, this is 
 ### Rank 3
 * b &lt;user> OR ban &lt;user> - This will ban the provided user
 * t &lt;user> OR timeout &lt;user> - This will timeout the provided user for 10 minutes
-* t &lt;user>  &lt;time> OR timeout &lt;user>  &lt;time> - This will timeotu the provided user for a specified amount of time.
+* t &lt;user>  &lt;time> OR timeout &lt;user>  &lt;time> - This will timeout the provided user for a specified amount of time.
 * ut &lt;user> - This will pardon a user from the channel (untime them out)
 * clear - This will clear the chat
 * ub &lt;user> OR unban &lt;user> - This will unban a user from the channel
@@ -49,5 +49,5 @@ You may have noticed a lack of ban commands and etc in the above lists, this is 
 * subsonly - Turns on only subscriber only mode for a channel
 * subsoff - Turns off subscriber only
 * r9kbeta - Enables r9kbeta, see r9kbetainfo for more information
-* r9kbetaoff - Disales r9kbeta, see r9kbetainfo for more information
+* r9kbetaoff - Disables r9kbeta, see r9kbetainfo for more information
 * r9kbetainfo - This will not allow users to post non-unique messages to the channel. It will check for a minimum of 9 characters that are not symbol unicode characters.
