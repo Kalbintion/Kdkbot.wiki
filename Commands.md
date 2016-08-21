@@ -55,10 +55,16 @@ This is a list of the percentage arguments that can be used in the _message_ por
 * %RND:_max_% &#8212; Replaces this with a random number from 0 to _max_.
 * %RND:_min_,_max_% &#8212; Replaces this with a random number from _min_ to _max_.
 * %LEET:_text_% &#8212; Replaces the supplied text with its leet equiavelents.
+* %FLIP:_text_% &#8212; Flips text to be upside-down.
+* %HASH:_text_,_type_% &#8212; Hashes a given _text_ in a given formatted hash algorithm
+* %REVERSE:_text_% &#8212; Reverses the given _text_
+* %PICK:_item1_,_item2_,...% &#8212; Picks a random element from the comma-separated text list.
+* %CHANUSER% &#8212; Replaces this with a random username from the channel. _Note: Will include all people in chatroom, regardless of viewing status, following, subscriber, donator, etc_
+* %CHANUSER:_index% &#8212; Replaces this with a username from the channel with index _index_
+* %JOIN:_text_,_separator_,_join_% &#8212; combines the _text_, splitting it based on its _separator_ and then combining its _join_ value.
 * %UPPER:_text_% &#8212; replaces the supplied _text_ in its all uppercase form.
 * %LOWER:_text_% &#8212; Replaces the supplied _text_ in its all lowercase form.
-* %CHANUSER% &#8212; Replaces this with a random username from the channel. _Note: Will include all people in chatroom, regardless of viewing status, following, subscriber, donator, etc_
-* %CHANUSER:_index% &#8212; Replaces this with a username from the channel with index _index_.
+
 
 ### Percent-Args Nesting
 Nesting of Percent-Args is possible, however there is a specific order in which these are processed and can severely impact the outcome of the message. Some care has been taken into consideration of which would be best and when to process, but not all instances are available. The order in which the percent-args are processed are:
