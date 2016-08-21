@@ -62,18 +62,19 @@ This is a list of the percentage arguments that can be used in the _message_ por
 * %CHANUSER% &#8212; Replaces this with a random username from the channel. _Note: Will include all people in chatroom, regardless of viewing status, following, subscriber, donator, etc_
 * %CHANUSER:_index% &#8212; Replaces this with a username from the channel with index _index_
 * %JOIN:_text_,_separator_,_join_% &#8212; combines the _text_, splitting it based on its _separator_ and then combining its _join_ value.
-* %UPPER:_text_% &#8212; replaces the supplied _text_ in its all uppercase form.
+* %UPPER:_text_% &#8212; Replaces the supplied _text_ in its all uppercase form.
 * %LOWER:_text_% &#8212; Replaces the supplied _text_ in its all lowercase form.
+* %PAGETITLE:_url_% &#8212; Returns a given _url_s page title.
 
 
 ### Percent-Args Nesting
 Nesting of Percent-Args is possible, however there is a specific order in which these are processed and can severely impact the outcome of the message. Some care has been taken into consideration of which would be best and when to process, but not all instances are available. The order in which the percent-args are processed are:
-* %CMD:_cmd_%
 * %USER%
 * %CHAN%
 * %LOGIN%
 * %HOSTNAME%
 * %ARGS%
+* %CMD:_cmd_%
 * %ARGS:_index_%
 * %CNTR:_name_%
 * %CNTR++:_name_%
@@ -86,6 +87,12 @@ Nesting of Percent-Args is possible, however there is a specific order in which 
 * %UPPER:_text_%
 * %LOWER:_text_%
 * %LEET:_text_%
+* %FLIP:_text_%
+* %HASH:_text_,_type_%
+* %REVERSE:_text_%
+* %PICK:_list_%
+* %JOIN:_list_,_seperator_,_join_%
+* %PAGETITLE:_url_%
 
 If nesting them are desired, please keep in mind that whatever the output may be from the previous operation is what will be sent to the next operation. Some operations cannot be nested properly due to the fact that they require additional information and will instantly assume the % following a : is the end of the percent-arg. See examples below for some ideas.
 
