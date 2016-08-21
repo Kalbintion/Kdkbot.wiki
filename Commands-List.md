@@ -21,7 +21,7 @@ There are presently no default commands at this level.
 
 ## Rank 3
 * [commands new](/Kalbintion/Kdkbot/wiki/Commands) &lt;trigger> &lt;level> &lt;message>
-* [commands edit](/Kalbintion/Kdkbot/wiki/Commands) &lt;trigger> &lt;level> &lt;message>
+* [commands edit](/Kalbintion/Kdkbot/wiki/Commands) &lt;trigger> &lt;method> &lt;new value> - Please see documentation for more information on valid _method_ values.
 * [perm](/Kalbintion/Kdkbot/wiki/Perm) &lt;set &lt;user> &lt;rank> | get &lt;user>>
 * [raid](/Kalbintion/Kdkbot/wiki/Raid) &lt;user>
 
