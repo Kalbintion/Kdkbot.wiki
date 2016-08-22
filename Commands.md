@@ -102,3 +102,13 @@ Examples:
 * %UPPER:%ARGS%% will result in a message saying "%ARGS%" (%ARGS% is what is supplied by a user)
 * %ARGS:%ARGS%% will result in the same message being repeated _if and only if_ the message is "1" - fails to show anything in any other case
 * %CNTR:%ARGS%% will return a counter value for the given message. Will not show anything if the supplied counter doesnt exist.
+
+## Examples
+These are some examples of how the _commands_ command works under various scenarios. Note that these commands could be sequentially sent to a channel to see each one take effect before the final line removing the example _helloworld_ commmand used in the examples.
+
+* commands new helloworld 0 Hello Everyone!
+* commands edit helloworld message Hello Everybody!
+* commands edit helloworld rank 2
+* commands view helloworld message
+* commands view helloworld rank
+* commands remove helloworld
