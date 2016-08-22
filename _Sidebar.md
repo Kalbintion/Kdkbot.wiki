@@ -11,6 +11,7 @@
 * [[Counter]]
 * [[Filter]]
 * [[Forwarder]]
+* [[Stats]]
 
 **Internal Info**
 * [[Master Commands]]
