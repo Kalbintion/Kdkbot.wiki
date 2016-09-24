@@ -4,13 +4,13 @@
 filter &lt;&lt;new> &lt;type> &lt;name> &lt;regex> | &lt;remove> (&lt;index> | &lt;name>) | &lt;view> (&lt;index> | &lt;name>) &lt;value> | &lt;edit> (&lt;index> | &lt;name>) &lt;value> &lt;new_value> | &lt;save> | &lt;reload> | &lt;size>
 
 Since the above can be a bit annoying to decipher, the syntax for each sub-command is as follows:
-* filter &lt;new> &lt;type> &lt;name> &lt;regex>
-* filter &lt;remove> (&lt;index> | &lt;name>)
-* filter &lt;view> (&lt;index> | &lt;name>) &lt;value>
-* filter &lt;edit> (&lt;index> | &lt;name>) &lt;value> &lt;new value>
-* filter &lt;save>
-* filter &lt;reload>
-* filter &lt;size>
+* filter new &lt;type> &lt;name> &lt;regex>
+* filter remove (&lt;index> | &lt;name>)
+* filter view (&lt;index> | &lt;name>) &lt;value>
+* filter edit (&lt;index> | &lt;name>) &lt;value> &lt;new value>
+* filter save
+* filter reload
+* filter ;size
 
 # New
 _filter new_ will create a new filter with a given human readable _name_ with type _type_ (See Type for more information) and regular expression (_regex_).
