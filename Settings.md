@@ -36,3 +36,6 @@ Currently unused.
 
 ### masterCommands
 The username the bot should refer to for all [[Master Commands]] to make sure they are able to be used. These commands are always prefixed with a double pipe (||). _This setting is temporary until a web-end can be developed._
+
+### twitterOAuth, twitterOAuthSecret, twitterOAuthConsumer, twitterOAuthConsumerSecret
+These four fields are used to authorize access to a particular account on twitter and used for status updates in regards to the bot.
