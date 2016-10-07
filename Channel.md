@@ -31,3 +31,9 @@ This is the same as a permission rank level for the perm command. Accepts only n
 
 ## rankForward
 This is the same as a permission rank level for the forward command. Accepts only numbers at this time.
+
+## msgPrefix
+This string is attached to the start all messages going into a channel. Accepts any input, including nothing (_channel msgprefix_) to clear it.
+
+## msgSuffix
+This string is attached to the end all messages going into a channel. Accepts any input, including nothing (_channel msgsuffix_) to clear it.
