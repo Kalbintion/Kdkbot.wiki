@@ -14,18 +14,27 @@ These words can be used whenever a rank level is required to be used. This is of
 
 `
 case "normal", "n":
+
 	return 1;
+
 case "regular", "r":
+
 	return 2;
+
 case "moderator", "mod", "m":
+
 	return 3;
+
 case "supermoderator", "smod", "supermod", "sm":
+
 	return 4;
 case "channeloperator", "chanop", "co", "op", "owner":
 	return 5;
+
 case "max", "*":
 	return Integer.MAX_VALUE; // ~2.1 billion
 case "/", "min":
+
 	return Integer.MIN_VALUE; // ~-2.1 billion
 case "nobody", other given values:
 	return 0;
