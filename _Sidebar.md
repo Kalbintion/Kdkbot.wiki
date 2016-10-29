@@ -11,6 +11,7 @@
 * [[Counter]]
 * [[Filter]]
 * [[Forwarder]]
+* [[Perm]]
 * [[Stats]]
 
 **Internal Info**
