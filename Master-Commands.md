@@ -2,12 +2,6 @@
 
 Master commands are commands that are tied to a single username, by default it is Kalbintion, these commands can only ever be ran by this person, which can be assigned via the [[Settings]].cfg file, and are used for joining, leaving, and doing other channel management commands as well as offering features that may not be fully developed and are currently in testing phases.
 
-### leavechan
-_leavechan_ takes no arguments and will permanently leave the channel it received this command in. It does not delete any channel information created while having been there.
-
-### joinchan
-_joinchan #channel_ will join the #channel provided. The # character is required.
-
 ### debug enable/disable
 _debug enable/disable_ will enable/disable console output debug messages used in aiding the bots development cycle.
 
@@ -41,5 +35,11 @@ _echotoall <msg>_ will send <msg> to all channels the bot is present in. This is
 ### color
 _color <color>_ will change the bots username color to the provided <color>
 
-### initchan
-_initchan_ will initialize the channel by giving the channel owner and the person marked by masterCommands a rank of 5 in the channel.
+### status
+_status_ will send a tweet out using the Twitter implementation with the given information. This does not check character limit nor does it do anything explicitly with anything over the character limits. This is handled by Twitter4J.
+
+### ram?
+_ram?_ will send to the chat the estimated amount of memory used by the bot.
+
+### gc
+_gc_ will suggest two garbage collections be done by the java GC using System.gc();
