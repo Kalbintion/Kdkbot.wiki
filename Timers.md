@@ -1,4 +1,4 @@
-***TIMER*** is a basic command found in any channel Kdkbot is a part of. timer's are used to repeat messages in a channel on a given interval.
+***timer*** is a basic command found in any channel Kdkbot is a part of. timer's are used to repeat messages in a channel on a given interval.
 
 ## Syntax
 * timer new &lt;id> &lt;delay> &lt;message> | remove &lt;id> | edit &lt;id> &lt;message>
