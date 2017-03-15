@@ -1,6 +1,7 @@
 **Quick Starts**
 * [[Requesting The Bot]]
 * [[Command Reference]]
+* [[Timers|Timed Messages]]
 
 **Extensive Documentations**
 * [[AMA]]
@@ -13,6 +14,7 @@
 * [[Forwarder]]
 * [[Perm]]
 * [[Stats]]
+* [[Timers]]
 
 **Internal Info**
 * [[Master Commands]]
