@@ -1,7 +1,7 @@
 **Quick Starts**
 * [[Requesting The Bot]]
 * [[Command Reference]]
-* [[Timers|Timed Messages]]
+* [[Timed Messages|Timers]]
 
 **Extensive Documentations**
 * [[AMA]]
