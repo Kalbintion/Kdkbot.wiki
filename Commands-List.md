@@ -12,6 +12,10 @@ There are presently no default commands at this level.
 * [ama](/Kalbintion/Kdkbot/wiki/AMA) &lt;get &lt;index> | add &lt;question> | remove &lt;index> | save | next | index | repeat>
 * [commands](/Kalbintion/Kdkbot/wiki/Commands) list [rank]
 * [quote](/Kalbintion/Kdkbot/wiki/Quote) &lt;get &lt;index> | add &lt;quote> | remove &lt;index> | save>
+* viewers
+* uptime
+* game
+* status
 
 ## Rank 2
 * [multi](/Kalbintion/Kdkbot/wiki/Multi) &lt;user1 [user2 [userN ...]]>
@@ -21,6 +25,8 @@ There are presently no default commands at this level.
 * [commands edit](/Kalbintion/Kdkbot/wiki/Commands) &lt;trigger> &lt;method> &lt;new value> - Please see documentation for more information on valid _method_ values.
 * [perm](/Kalbintion/Kdkbot/wiki/Perm) &lt;set &lt;user> &lt;rank> | get &lt;user>>
 * [raid](/Kalbintion/Kdkbot/wiki/Raid) &lt;user>
+* game new_game
+* status new_status
 
 ## Rank 4
 There are presently no default commands at this level.
