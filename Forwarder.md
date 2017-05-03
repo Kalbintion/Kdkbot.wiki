@@ -49,7 +49,7 @@ The following is the full text communication of how to deny the forwarding syste
 ### Stopping Process
 The following is the full text communication of how to stop the forwarding system between the channels `kalbintion` and `taitfox` after it has been started. Example formatted as `channel - user: message`
 ```
-#kalbintion - kalbintion: !fwd taitfox\r\n
+#kalbintion - kalbintion: !fwd taitfox
 #kalbintion - kdkbot: Sent forward request, awaiting reply.
 #taitfox - kdkbot: #kalbintion has requested forwarding permissions. Type '!afwd kalbintion' to authorize or '!dfwd kalbintion' to deny.
 ...
