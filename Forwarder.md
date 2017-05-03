@@ -22,7 +22,7 @@ __sfwd to__ stops an agreed forwarding request from continuing.
 ### Accepting Process
 The following is the full text communication of how to initialize the forwarding system between the channels `kalbintion` and `taitfox`. Example formatted as `channel - user: message`
 ```
-#kalbintion - kalbintion: !fwd taitfox\r\n
+#kalbintion - kalbintion: !fwd taitfox
 #kalbintion - kdkbot: Sent forward request, awaiting reply.
 #taitfox - kdkbot: #kalbintion has requested forwarding permissions. Type '+afwd kalbintion' to authorize or '+dfwd kalbintion' to deny.
 ...
@@ -37,7 +37,7 @@ The following is the full text communication of how to initialize the forwarding
 ### Denying Process
 The following is the full text communication of how to deny the forwarding system between the channels `kalbintion` and `taitfox`. Example formatted as `channel - user: message`
 ```
-#kalbintion - kalbintion: !fwd taitfox\r\n
+#kalbintion - kalbintion: !fwd taitfox
 #kalbintion - kdkbot: Sent forward request, awaiting reply.
 #taitfox - kdkbot: #kalbintion has requested forwarding permissions. Type '!afwd kalbintion' to authorize or '!dfwd kalbintion' to deny.
 ...
