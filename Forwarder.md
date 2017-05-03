@@ -1,22 +1,66 @@
-**Warning: This command is not fully implemented**
-
 **forward** or **fwd** is a channel operator only core command found with Kdkbot. This command is designed to permit channel operators to forward chat between them.
 
 ## Syntax
-forward &lt;to &lt;channel> | accept | prefix &ltformat>>>
+fwd &lt;to> | forward &lt;to>
+afwd &lt;from> | acceptforward &lt;from>
+dfwd &lt;from> | denyforward &lt;from>
+sfwd &lt;to> | stopforward &lt;to>
 
-Since the above can be a bit annoying to decipher, the syntax for each sub-command is as follows:
-* forward to &lt;channel>
-* forward accept
-* forward prefix &lt;format>
+## Forward
+__fwd to__ sends a forward request to another channel. The bot must be in both channels for this to request, otherwise it will state that it does not exist in the other channel.
 
-## To
-_forward to_ sends a request to a given channel to be accepted as a forwarded to channel.
+## Accept Forward
+__afwd from__ accepts a forwarding request from another channel. Once accepted, messages will begin being sent between the channels.
 
-## Accept
-_forward accept_ accepts a request from a requested channel.
+## Deny Forward
+__dfwd from__ denies a forwarding request from another channel. Once denied, messages will not be sent between the channels and a new request will have to be made.
 
-## Prefix
-_forward prefix_ changes the prefixed message to all forwarded messages. By default it is "%USER%: "
+## Stop Forward
+__sfwd to__ stops an agreed forwarding request from continuing.
 
-For formatting this, please see See [Percent-Args](Commands#percent-args)
+## Examples
+### Accepting Process
+The following is the full text communication of how to initialize the forwarding system between the channels `kalbintion` and `taitfox`. Example formatted as `channel - user: message`
+```
+#kalbintion - kalbintion: !fwd taitfox\r\n
+#kalbintion - kdkbot: Sent forward request, awaiting reply.
+#taitfox - kdkbot: #kalbintion has requested forwarding permissions. Type '+afwd kalbintion' to authorize or '+dfwd kalbintion' to deny.
+...
+#taitfox: - taitfox: !afwd kalbintion
+#taitfox - kdkbot: Forwarding authorization request accepted.
+#kalbintion - kdkbot: Forwarding authorization request accepted.
+...
+#kalbintion - random_joe: hello!
+#taitfox - kdkbot: random_joe: hello!
+```
+
+### Denying Process
+The following is the full text communication of how to deny the forwarding system between the channels `kalbintion` and `taitfox`. Example formatted as `channel - user: message`
+```
+#kalbintion - kalbintion: !fwd taitfox\r\n
+#kalbintion - kdkbot: Sent forward request, awaiting reply.
+#taitfox - kdkbot: #kalbintion has requested forwarding permissions. Type '!afwd kalbintion' to authorize or '!dfwd kalbintion' to deny.
+...
+#taitfox: - taitfox: !dfwd kalbintion
+#taitfox - kdkbot: Forwarding authorization request denied.
+#kalbintion - kdkbot: Forwarding authorization request denied.
+```
+
+### Stopping Process
+The following is the full text communication of how to stop the forwarding system between the channels `kalbintion` and `taitfox` after it has been started. Example formatted as `channel - user: message`
+```
+#kalbintion - kalbintion: !fwd taitfox\r\n
+#kalbintion - kdkbot: Sent forward request, awaiting reply.
+#taitfox - kdkbot: #kalbintion has requested forwarding permissions. Type '!afwd kalbintion' to authorize or '!dfwd kalbintion' to deny.
+...
+#taitfox: - taitfox: !afwd kalbintion
+#taitfox - kdkbot: Forwarding authorization request accepted.
+#kalbintion - kdkbot: Forwarding authorization request accepted.
+...
+#kalbintion - random_joe: hello!
+#taitfox - kdkbot: random_joe: hello!
+...
+#taitfox - taitfox: !sfwd kalbintion
+#taitfox - kdkbot: Stopping message forwarding.
+#kalbintion - kdkbot: Stopping message forwarding.
+```
