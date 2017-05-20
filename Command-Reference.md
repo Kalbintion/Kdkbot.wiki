@@ -4,24 +4,34 @@ _Kdkbot_ by default uses the exclamation mark character (!) and comes with comma
 
 # Channel Settings
 ###### Changing command prefix
-* **channel commandPrefix something** will change the command prefix (default |) to _something_.
+* <tt>channel commandPrefix something</tt> will change the command prefix (default !) to <tt>something</tt>.
 
 ###### Enable/Disable the bot
-* **channel commandProcessing true/false** will enable (_true_) or disable (_false_) the bot in the channel, the channel commands will still work.
+* <tt>channel commandProcessing true/false</tt> will enable (<tt>true</tt>) or disable (<tt>false</tt>) the bot in the channel, the channel command will still work.
 
 # Giving Users Permission
-In order to give users in the channel permission, the **perm** command is needed and is required to allow users to use any command that does not have a rank of 0.
+In order to give users in the channel permission, the <tt>perm</tt> command is needed and is required to allow users to use any command that does not have a rank of 0 or lower. This command is similar to other bots that have a <tt>regular</tt> command.
+
 ###### Give a user permission:
-* **perm set someone 3** will give _someone_ level 3 permission with the bot.
+* <tt>perm set someone 3</tt> will give <tt>someone</tt> level 3 permission with the bot.
 
 ###### Check a users permission level:
-* **perm get someone** will tell, in chat, what _someone_'s permission level with the bot is.
+* <tt>perm get someone</tt> will tell, in chat, what <tt>someone</tt>'s permission level with the bot is.
 
 # Custom Commands
 There is a lot of information for custom commands on the [[Commands]] page, and have a lot of flexibility in them on what they can do. For detailed information, do visit the [[Commands]] page.
 
 ###### Adding a Basic Command:
-* **commands new something 0 some message** will create a new custom command that will be available to everyone (that 0), triggered by _something_ and will send to the chat _some message_.
+* <tt>commands new something 0 some message</tt> will create a new custom command that will be available to everyone (that 0), triggered by <tt>something</tt> and will send to the chat <tt>some message</tt>.
+
+**Example:**
+To create a command that links to your patreon page, use the following:
+* <tt>commands new patreon 0 You can support the stream by subscribing on patreon! patreon.com/Kalbintion</tt>
+* * will create a command that is triggered with <tt>!patreon</tt>, being available to everyone (<tt>0</tt>), and sending the message <tt>You can support the stream by subscribing on patreon! patreon.com/Kalbintion</tt>
 
 ###### Removing a command:
-* **commands remove something** will remove the command that is triggered by _something_.
+* <tt>commands remove something</tt> will remove the command that is triggered by _something_.
+
+**Example:**
+To remove the patreon command, as created in the **Adding a Basic Command** example, use the following:
+* <tt>commands remove patreon</tt>
