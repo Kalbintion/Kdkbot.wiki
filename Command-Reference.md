@@ -1,6 +1,6 @@
 **Note:** _This page is dedicated to listing out basic help for commands to get people started with kdkbot quickly. For more in-depth and detailed information about a particular command, please visit that commands page directly where extensive information on it will be given._
 
-_Kdkbot_ by default uses the pipe character (|) typically located above the enter key or next to the **]** key on US keyboards and comes with commands that are only able to be used to people with a rank of 1 or higher. These can be changed through either the [[Channel]] command settings or by using the [[Commands]] command.
+_Kdkbot_ by default uses the exclamation mark character (!) and comes with commands that are only able to be used to people with a rank of 1 or higher. These can be changed through either the [[Channel]] command settings or by using the [[Commands]] command.
 
 # Channel Settings
 ###### Changing command prefix
