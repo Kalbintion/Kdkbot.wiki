@@ -65,6 +65,8 @@ This is a list of the percentage arguments that can be used in the _message_ por
 * %UPPER:_text_% &#8212; Replaces the supplied _text_ in its all uppercase form.
 * %LOWER:_text_% &#8212; Replaces the supplied _text_ in its all lowercase form.
 * %PAGETITLE:_url_% &#8212; Returns a given _url_s page title.
+* %WFM:_thing_% &#8212; Returns the current price of an item from Warframe through the Warframe.market website
+* %WFS:_type_,_base_,_baseLevel_,_currentLevel_% &#8212; Scales up the stats based on the Warframe formulas.
 
 
 ### Percent-Args Nesting
