@@ -16,7 +16,7 @@ _timer edit_ will edit a timer based on _id_'s _message_. If any flags are speci
 This is enabled by default of all timers, however if you wish to disable/enable, use the command <tt>timer edit &lt;id> needslive true/false</tt>
 
 #### Requiring Certain # of Messages
-Use <tt>timer edit &ltid> msgcount ###</tt> to change the amount of messages required per cycle for it to be sent. Set <tt>###</tt> to 0 to remove requirement. Note: If this setting is set to 5, and only 3 messages are sent within the time frame only, then the message will not be sent and require 5 messages to be sent within the next cycle. That is to say it resets the amount of messages received every cycle. Done to prevent spam when chat gets quiet at certain points.
+Use <tt>timer edit id msgcount ###</tt> to change the amount of messages required per cycle for it to be sent. Set <tt>###</tt> to 0 to remove requirement. Note: If this setting is set to 5, and only 3 messages are sent within the time frame only, then the message will not be sent and require 5 messages to be sent within the next cycle. That is to say it resets the amount of messages received every cycle. Done to prevent spam when chat gets quiet at certain points.
 
 #### Requiring Certain Game
 Use <tt>timer edit id reqgame game_name</tt> to change the name of the game required for the message to be sent. Leave <tt>game_name</tt> empty to remove the restriction.
