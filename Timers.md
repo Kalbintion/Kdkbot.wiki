@@ -19,4 +19,4 @@ This is enabled by default of all timers, however if you wish to disable/enable,
 Use <tt>timer edit &ltid> msgcount ###</tt> to change the amount of messages required per cycle for it to be sent. Set <tt>###</tt> to 0 to remove requirement. Note: If this setting is set to 5, and only 3 messages are sent within the time frame only, then the message will not be sent and require 5 messages to be sent within the next cycle. That is to say it resets the amount of messages received every cycle. Done to prevent spam when chat gets quiet at certain points.
 
 #### Requiring Certain Game
-Use <tt>timer edit &ltid> reqgame game_name</tt> to change the name of the game required for the message to be sent. Leave <tt>game_name</tt> empty to remove the restriction.
+Use <tt>timer edit id reqgame game_name</tt> to change the name of the game required for the message to be sent. Leave <tt>game_name</tt> empty to remove the restriction.
