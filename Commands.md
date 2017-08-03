@@ -67,7 +67,8 @@ This is a list of the percentage arguments that can be used in the _message_ por
 * %PAGETITLE:_url_% &#8212; Returns a given _url_s page title.
 * %WFM:_thing_% &#8212; Returns the current price of an item from Warframe through the Warframe.market website
 * %WFS:_type_,_base_,_baseLevel_,_currentLevel_% &#8212; Scales up the stats based on the Warframe formulas.
-
+* %GAME:_user_% &#8212; Returns the game found on Twitch for a given username that they last had marked
+* %TITLE:_user_% &#8212; Returns the stream title found on Twitch for a given username that they last had marked
 
 ### Percent-Args Nesting
 Nesting of Percent-Args is possible, however there is a specific order in which these are processed and can severely impact the outcome of the message. Some care has been taken into consideration of which would be best and when to process, but not all instances are available. The order in which the percent-args are processed are:
@@ -95,6 +96,10 @@ Nesting of Percent-Args is possible, however there is a specific order in which 
 * %PICK:_list_%
 * %JOIN:_list_,_seperator_,_join_%
 * %PAGETITLE:_url_%
+* %WFM:_item_%
+* %WFS:_type_,_base_,_level_,_current level_%
+* %GAME:_user_%
+* %TITLE:_user_%
 
 If nesting them are desired, please keep in mind that whatever the output may be from the previous operation is what will be sent to the next operation. Some operations cannot be nested properly due to the fact that they require additional information and will instantly assume the % following a : is the end of the percent-arg. See examples below for some ideas.
 
