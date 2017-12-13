@@ -31,6 +31,7 @@ This is a list of the percentage arguments that can be used in the _message_ por
 * %WFS:_type_,_base_,_baseLevel_,_currentLevel_% &#8212; Scales up the stats based on the Warframe formulas.
 * %GAME:_user_% &#8212; Returns the game found on Twitch for a given username that they last had marked
 * %TITLE:_user_% &#8212; Returns the stream title found on Twitch for a given username that they last had marked
+* %SEQ:_id_,_item_,_item_,...% &#8212; Returns one of the provided _items_ sequentially and stores the current sequential message on the provided _id_. Do not use the same _id_ twice or unexpected behaviour may occur.
 
 ### Percent-Args Nesting
 Nesting of Percent-Args is possible, however there is a specific order in which these are processed and can severely impact the outcome of the message. Some care has been taken into consideration of which would be best and when to process, but not all instances are available. The order in which the percent-args are processed are:
@@ -51,6 +52,7 @@ Nesting of Percent-Args is possible, however there is a specific order in which 
 * %CHANUSER:_index_%
 * %UPPER:_text_%
 * %LOWER:_text_%
+* %SEQ:_id_,_item_,_item_,...%
 * %LEET:_text_%
 * %FLIP:_text_%
 * %HASH:_text_,_type_%
