@@ -39,7 +39,7 @@ A rank may be specified afterwards to only show commands at a particular rank. (
 ## Percent-Args
 Percent-Args is a method in which to include non-static information within custom commands. Their syntax is styled around the Windows Batch Variable system and those familiar with that system should feel at home with these.
 
-For more information, see the main article: [Percent-Args](../Percent-Args)
+For more information, see the main article: [Percent-Args](Percent-Args)
 
 ## Examples
 These are some examples of how the _commands_ command works under various scenarios. Note that these commands could be sequentially sent to a channel to see each one take effect before the final line removing the example _helloworld_ commmand used in the examples.
