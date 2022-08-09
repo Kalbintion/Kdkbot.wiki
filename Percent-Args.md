@@ -12,7 +12,9 @@ This is a list of the percentage arguments that can be used in the _message_ por
 * %ARGS:_index_% &#8212; Replaces this with the argument matching _index_. Commands are split into separated arguments by spaces. i.e: "examplecommand this is a set of arguments" gives %ARGS:1% the word "this" and %ARGS:6% the word "arguments"
 * %CNTR:_name_% &#8212; Replaces this with a counters value given by _name_. See [Counter](/Kalbintion/Kdkbot/wiki/Counter) for more information
 * %CNTR++:_name_% &#8212; Replaces this with a counters value given by _name_, and then increments the counter by one. See [Counter](/Kalbintion/Kdkbot/wiki/Counter) for more information
+* %++CNTR:_name_% &#8212; Replaces this with a counters value given by _name_ after incrementing the counter by one. See [Counter](/Kalbintion/Kdkbot/wiki/Counter) for more information
 * %CNTR--:_name_% &#8212; Replaces this with a counters value given by _name_, and then decrements the counter by one. See [Counter](/Kalbintion/Kdkbot/wiki/Counter) for more information
+* %--CNTR:_name_% &#8212; Replaces this with a counters value given by _name_ after decrementing the counter by one. See [Counter](/Kalbintion/Kdkbot/wiki/Counter) for more information
 * %RND% &#8212; Replaces this with a random number from -2 billion to 2 billion.
 * %RND:_max_% &#8212; Replaces this with a random number from 0 to _max_.
 * %RND:_min_,_max_% &#8212; Replaces this with a random number from _min_ to _max_.
